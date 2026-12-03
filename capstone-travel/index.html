@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="Trailnest plans small-group and private tours across India: Manali, Goa, Rajasthan and Kerala.">
+  <title>Trailnest | Tours across India</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Nunito+Sans:wght@400;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container bar">
+      <a class="brand" href="#top"><img src="images/logo.svg" alt="" width="36" height="36"><span>Trailnest</span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="burger" aria-hidden="true"><span></span></label>
+      <nav aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#packages">Packages</a></li>
+          <li><a href="#itinerary">Itinerary</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a class="btn btn-small" href="#inquiry">Plan my trip</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO BANNER -->
+    <section class="hero" id="top">
+      <img class="hero-bg" src="images/hero.svg" alt="" width="1600" height="700">
+      <div class="container hero-text">
+        <h1>Pick a place. We handle the rest.</h1>
+        <p>Small-group and private tours across India, with stays, transport and local guides sorted before you pack.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#packages">See tour packages</a>
+          <a class="btn btn-light" href="#inquiry">Send an inquiry</a>
+        </div>
+        <ul class="facts" aria-label="Trailnest at a glance">
+          <li><strong>4,200+</strong> travellers hosted</li>
+          <li><strong>4.8/5</strong> average rating</li>
+          <li><strong>24/7</strong> trip support</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PACKAGES -->
+    <section class="container packages" id="packages" aria-labelledby="pk-title">
+      <h2 id="pk-title">Tour packages</h2>
+      <p class="lead">Every price is per person, based on two sharing, and includes stays, breakfast, transfers and
+        guides.</p>
+      <ul class="pkg-grid">
+        <li>
+          <article class="pkg">
+            <figure><img src="images/manali.svg" alt="Snow-capped mountains above pine forest in Manali" width="800"
+                height="500">
+              <figcaption class="tag">Hills</figcaption>
+            </figure>
+            <div class="pkg-body">
+              <h3>Manali Snow Escape</h3>
+              <p class="chips"><span>5 days</span><span>Max 12 guests</span></p>
+              <ul class="ticks">
+                <li>Solang Valley and Atal Tunnel</li>
+                <li>Riverside stay in Old Manali</li>
+              </ul>
+              <p class="price"><strong>₹18,900</strong> <span>per person</span></p>
+              <a class="btn btn-ghost" href="#inquiry">Ask about Manali</a>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="pkg">
+            <figure><img src="images/goa.svg" alt="Palm tree on a Goa beach at sunset" width="800" height="500">
+              <figcaption class="tag">Beach</figcaption>
+            </figure>
+            <div class="pkg-body">
+              <h3>Goa Slow Coast</h3>
+              <p class="chips"><span>4 days</span><span>Max 10 guests</span></p>
+              <ul class="ticks">
+                <li>South Goa beaches and Fontainhas walk</li>
+                <li>Beachside villa stay</li>
+              </ul>
+              <p class="price"><strong>₹14,500</strong> <span>per person</span></p>
+              <a class="btn btn-ghost" href="#inquiry">Ask about Goa</a>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="pkg">
+            <figure><img src="images/jaipur.svg" alt="Desert dunes and a fort at golden hour in Rajasthan" width="800"
+                height="500">
+              <figcaption class="tag">Heritage</figcaption>
+            </figure>
+            <div class="pkg-body">
+              <h3>Rajasthan Royal Trail</h3>
+              <p class="chips"><span>6 days</span><span>Max 14 guests</span></p>
+              <ul class="ticks">
+                <li>Jaipur, Jodhpur and Jaisalmer</li>
+                <li>Desert camp night with folk music</li>
+              </ul>
+              <p class="price"><strong>₹24,800</strong> <span>per person</span></p>
+              <a class="btn btn-ghost" href="#inquiry">Ask about Rajasthan</a>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="pkg">
+            <figure><img src="images/kerala.svg" alt="Houseboat on the Kerala backwaters among palm trees" width="800"
+                height="500">
+              <figcaption class="tag">Backwaters</figcaption>
+            </figure>
+            <div class="pkg-body">
+              <h3>Kerala Backwaters</h3>
+              <p class="chips"><span>5 days</span><span>Max 10 guests</span></p>
+              <ul class="ticks">
+                <li>Private houseboat in Alleppey</li>
+                <li>Munnar tea estate visit</li>
+              </ul>
+              <p class="price"><strong>₹21,200</strong> <span>per person</span></p>
+              <a class="btn btn-ghost" href="#inquiry">Ask about Kerala</a>
+            </div>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ITINERARY -->
+    <section class="itinerary" id="itinerary" aria-labelledby="it-title">
+      <div class="container it-grid">
+        <div class="it-intro">
+          <h2 id="it-title">Sample itinerary: Kerala Backwaters</h2>
+          <p class="lead">Five days, one hotel change and no early-morning rushes. Timings can shift to match your
+            group.</p>
+          <img src="images/kerala.svg" alt="Kerala houseboat illustration" width="800" height="500">
+        </div>
+        <ol class="timeline">
+          <li>
+            <h3>Day 1: Arrive in Kochi</h3>
+            <p>Airport pickup, a stroll through Fort Kochi and a seafood dinner by the Chinese fishing nets.</p>
+          </li>
+          <li>
+            <h3>Day 2: Munnar tea country</h3>
+            <p>Drive into the hills, walk a tea estate and watch the sunset from Echo Point.</p>
+          </li>
+          <li>
+            <h3>Day 3: Thekkady spice trail</h3>
+            <p>Visit a spice garden in the morning and take a lake cruise at dusk.</p>
+          </li>
+          <li>
+            <h3>Day 4: Alleppey houseboat</h3>
+            <p>Board your private houseboat, with lunch cooked onboard and an overnight stay on the water.</p>
+          </li>
+          <li>
+            <h3>Day 5: Departure</h3>
+            <p>Slow breakfast, a village canoe ride and a drop at Kochi airport.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="container reviews" id="reviews" aria-labelledby="rv-title">
+      <h2 id="rv-title">What travellers say</h2>
+      <ul class="rv-grid">
+        <li>
+          <blockquote class="review">
+            <p class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</p>
+            <p>The Rajasthan trip ran like clockwork. Our guide in Jaisalmer knew every corner of the fort.</p>
+            <footer><img src="images/avatar1.svg" alt="" width="44" height="44"><cite>Ananya Mehta<span>Rajasthan Royal
+                  Trail</span></cite></footer>
+          </blockquote>
+        </li>
+        <li>
+          <blockquote class="review">
+            <p class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</p>
+            <p>We changed our Goa dates twice and the team never made it a problem. The villa was spotless.</p>
+            <footer><img src="images/avatar2.svg" alt="" width="44" height="44"><cite>Rohan Kapoor<span>Goa Slow
+                  Coast</span></cite></footer>
+          </blockquote>
+        </li>
+        <li>
+          <blockquote class="review">
+            <p class="stars" role="img" aria-label="4 out of 5 stars">★★★★☆</p>
+            <p>Manali was beautiful. The snow made the drive slow, but the driver was careful and kept us updated.</p>
+            <footer><img src="images/avatar3.svg" alt="" width="44" height="44"><cite>Sana Qureshi<span>Manali Snow
+                  Escape</span></cite></footer>
+          </blockquote>
+        </li>
+      </ul>
+    </section>
+
+    <!-- INQUIRY FORM -->
+    <section class="inquiry" id="inquiry" aria-labelledby="iq-title">
+      <div class="container iq-grid">
+        <div>
+          <h2 id="iq-title">Send an inquiry</h2>
+          <p class="lead">Tell us where and when. A trip planner replies within one working day with a quote.</p>
+          <p class="contact-line"><a href="mailto:hello@trailnest.example">hello@trailnest.example</a></p>
+        </div>
+        <form action="#" method="post">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" placeholder="e.g. Ritam Srivastava" required>
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          <label for="phone">Phone number</label>
+          <input type="tel" id="phone" name="phone" placeholder="+91 99XXX XXXXX" required>
+          <div class="row">
+            <div><label for="dest">Destination</label>
+              <select id="dest" name="dest">
+                <option>Manali Snow Escape</option>
+                <option>Goa Slow Coast</option>
+                <option>Rajasthan Royal Trail</option>
+                <option selected>Kerala Backwaters</option>
+              </select>
+            </div>
+            <div><label for="date">Travel date</label><input type="date" id="date" name="date"></div>
+          </div>
+          <label for="guests">Number of travellers</label>
+          <input type="number" id="guests" name="guests" min="1" max="14" value="2">
+          <label for="msg">Anything else?</label>
+          <textarea id="msg" name="msg" rows="3" placeholder="Dietary needs, celebrations, budget"></textarea>
+          <button type="submit" class="btn">Request my quote</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container foot">
+      <p>© 2026 Trailnest. Demo project for a university capstone.</p>
+    </div>
+  </footer>
+</body>
+
+</html>
